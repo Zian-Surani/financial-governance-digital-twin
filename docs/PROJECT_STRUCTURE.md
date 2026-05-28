@@ -4,8 +4,8 @@ This map documents the project-owned folders that are part of the public reposit
 
 | Path | Documentation | Purpose |
 |---|---|---|
-| `.github/` | [`.github/README.md`](../.github/README.md) | GitHub Actions and repository automation. |
-| `.github/workflows/` | [`.github/workflows/README.md`](../.github/workflows/README.md) | CI workflow notes. |
+| `.github/` | [`.github/NOTES.md`](../.github/NOTES.md) | GitHub Actions and repository automation. |
+| `.github/workflows/` | [`.github/workflows/WORKFLOWS.md`](../.github/workflows/WORKFLOWS.md) | CI workflow notes. |
 | `backend/` | [`backend/README.md`](../backend/README.md) | FastAPI backend workspace. |
 | `backend/app/` | [`backend/app/README.md`](../backend/app/README.md) | Application source root. |
 | `backend/app/api/` | [`backend/app/api/README.md`](../backend/app/api/README.md) | API routers for auth, dataset, rules, graph, governance, investigation, reports, and regintel. |
